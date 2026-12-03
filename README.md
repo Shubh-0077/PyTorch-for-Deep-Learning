@@ -19,7 +19,7 @@ Theory and Keras notebooks: [100 Days of Deep Learning](<https://github.com/Shub
 | Section | Lectures | Status |
 | :--- | :---: | :---: |
 | Fundamentals | 1–6 | ✅ |
-| ANN | 7–10 | ⬜ |
+| ANN | 7–10 | ✅ |
 | CNN | 11–12 | ⬜ |
 | RNN & LSTM | 13–14 | ⬜ |
 
@@ -42,10 +42,10 @@ Theory and Keras notebooks: [100 Days of Deep Learning](<https://github.com/Shub
 
 | Topic / Concept | Status |
 | :--- | :---: |
-| **7. Building an ANN**: layers, activations, train and eval loop | ⬜ |
-| **8. Training on GPU**: CUDA check, `.to(device)` | ⬜ |
-| **9. Optimizing the Network**: dropout, weight decay, batch norm, optimizers | ⬜ |
-| **10. Hyperparameter Tuning**: Optuna study, trial, search space | ⬜ |
+| **7. Building an ANN**: layers, activations, train and eval loop | ✅ |
+| **8. Training on GPU**: CUDA check, `.to(device)` | ✅ |
+| **9. Optimizing the Network**: dropout, weight decay, batch norm, optimizers | ✅ |
+| **10. Hyperparameter Tuning**: Optuna study, trial, search space | ✅ |
 
 # CNN
 

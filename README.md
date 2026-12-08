@@ -20,8 +20,8 @@ Theory and Keras notebooks: [100 Days of Deep Learning](<https://github.com/Shub
 | :--- | :---: | :---: |
 | Fundamentals | 1–6 | ✅ |
 | ANN | 7–10 | ✅ |
-| CNN | 11–12 | ⬜ |
-| RNN & LSTM | 13–14 | ⬜ |
+| CNN | 11–12 | ✅ |
+| RNN & LSTM | 13–14 | ✅ |
 
 ✅ done · ⬜ pending
 
@@ -51,17 +51,17 @@ Theory and Keras notebooks: [100 Days of Deep Learning](<https://github.com/Shub
 
 | Topic / Concept | Status |
 | :--- | :---: |
-| **11. Building a CNN**: convolution, stride, padding, pooling | ⬜ |
-| **12. Transfer Learning**: pretrained models, freezing, fine-tuning | ⬜ |
+| **11. Building a CNN**: convolution, stride, padding, pooling | ✅ |
+| **12. Transfer Learning**: pretrained models, freezing, fine-tuning | ✅ |
 
 # RNN & LSTM
 
 | Topic / Concept | Status |
 | :--- | :---: |
-| **13. RNN**: embeddings, `nn.RNN`, hidden state | ⬜ |
-| Project: Question Answering System | ⬜ |
-| **14. LSTM**: vanishing gradient, gates, cell state, `nn.LSTM` | ⬜ |
-| Project: Next Word Predictor | ⬜ |
+| **13. RNN**: embeddings, `nn.RNN`, hidden state | ✅ |
+| Project: Question Answering System | ✅ |
+| **14. LSTM**: vanishing gradient, gates, cell state, `nn.LSTM` | ✅ |
+| Project: Next Word Predictor | ✅ |
 
 ---
 
